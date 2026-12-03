@@ -364,6 +364,9 @@ Advanced features:
 
 - You can use any wildcards supported by [Python's glob module][glob].
 
+- A single glob can be written directly, without a list: `web: "*"` means the same as
+  `web: ["*"]`. Use a list when you declare more than one addon.
+
 The following example shows these advanced features:
 
 ```yaml
@@ -605,7 +608,7 @@ placing it somewhere.
 ### `autoaggregate`
 
 This little script wraps `git-aggregator` to make it work fine and automatically with
-this image. Used in the [template][]'s `setup-devel.yaml` step.
+this image. Used in the [template][]'s `setup-devel` step.
 
 #### Example `repos.yaml` file
 
